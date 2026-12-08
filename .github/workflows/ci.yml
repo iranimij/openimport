@@ -36,7 +36,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: extdn/github-actions-m2/magento-coding-standard/8.3@98c07d7738dc0a337c51fe608f9bbf48b83baee2
+      - uses: extdn/github-actions-m2/magento-coding-standard/8.3@0e8009e773d4b9b7476b8ebb6ce5c2f64673dd52
 
   phpstan:
     name: PHPStan level 6
